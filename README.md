@@ -3,7 +3,7 @@
   <h1>q tool</h1>
   <p><b>Deadlock scouting, drafting and team analytics.</b></p>
   <p>Built for competitive coaches and teams.</p>
-  <p><a href="https://github.com/questadl/q-tool/releases/tag/v42">Download v42</a> · <a href="GETTING_STARTED.md">Quick start</a> · <a href="HELP_FAQ.md">Help & FAQ</a> · <a href="https://ko-fi.com/questadl">Support on Ko-fi</a></p>
+  <p><a href="https://github.com/questadl/q-tool/releases/tag/v43">Download v43</a> · <a href="GETTING_STARTED.md">Quick start</a> · <a href="HELP_FAQ.md">Help & FAQ</a> · <a href="https://ko-fi.com/questadl">Support on Ko-fi</a></p>
 </div>
 
 ## Built for your next scrim
@@ -48,7 +48,7 @@ Save exact drafts from Statlocker, add notes alongside individual picks or bans,
 
 ## Download & install
 
-**[Windows and Linux release — v42](https://github.com/questadl/q-tool/releases/tag/v42)**
+**[Windows and Linux release — v43](https://github.com/questadl/q-tool/releases/tag/v43)**
 
 Use the platform ZIP in the release assets, not the automatically generated GitHub Source code archive (this repository contains documentation only).
 
@@ -69,6 +69,8 @@ Existing users: close the app, back up the local database and extract over the e
 
 ## Help, feedback & support
 
+**[Send private feedback](https://tally.so/r/Z96K5v)** — report a bug, suggest a feature or share usability feedback without posting publicly.
+
 - [Getting started](GETTING_STARTED.md) — setup and first workflow
 - [FAQ](HELP_FAQ.md) — practical answers to common questions
 - [Changelog](CHANGELOG.md) — release history
@@ -82,4 +84,4 @@ Copyright © 2026 Questa. All rights reserved. **Proprietary software — not op
 
 Team data is stored locally. This is an independent, unofficial project, not endorsed by Valve, Statlocker or Deadlock API. Third-party data and assets remain subject to their respective terms and rights. Read [privacy](PRIVACY.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
-v42 is a preview release; native Windows validation is outstanding. Live data coverage depends on upstream services. Automatic updates are not yet implemented. The current Python packages include readable application code.
+v43 is a preview release; native Windows validation is outstanding. Live data coverage depends on upstream services. The app checks for new releases on startup and from the sidebar. Installation is manual. The current Python packages include readable application code.

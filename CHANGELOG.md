@@ -1,3 +1,11 @@
+# v43 — Updates and feedback
+
+- Check for new releases on startup or from the sidebar.
+- Send private feedback through the Tally form.
+- Clearer draft analytics labels, with saved chart selections retained.
+- Keep the cat taskbar icon and text-only loading screen.
+- Existing match data and draft logic are unchanged.
+
 # v42 — Launch branding
 
 - Use the supplied cat illustration for platform icons and the public project page only.

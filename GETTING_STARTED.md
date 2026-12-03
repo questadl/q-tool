@@ -1,4 +1,4 @@
-# q tool v42 — Quick start
+# q tool v43 — Quick start
 
 ## 1. Create a team
 Open **Create team** at the top left and select **Add new team**. Enter the team name and the six active players’ Statlocker profile URLs or Steam account IDs, one per line. Click **Save & find history**.
@@ -52,16 +52,16 @@ In **Draft Tool**, use **Edit** to set each player's hero pool. **Select / drag*
 - **Pick rate**: games with a hero / eligible games. **Win rate**: wins / known results with the hero.
 - **Ban rate**, presence and average pick position use complete recorded drafts, not composition-only matches.
 - **Draft → Draft Analytics → Hero overview** shows frequency and performance. **Pick / ban results** lets you choose side, actor, action and order. Pick-order and ban outcomes require linked complete drafts and known results; unordered picks can use verified final lineups.
-- **WR vs team average (pp)**: conditional win rate minus eligible baseline, in percentage points (75% − 60% = +15 pp). Association is not causation.
+- **Win rate vs team average (pp)**: conditional win rate minus eligible baseline, in percentage points (75% − 60% = +15 pp). Association is not causation.
 - **Pick / ban distribution**: share of action events, not share of games (2 out of 18 actions = 11.1%). Use **?** for graph definitions.
 
 ## 9. Help and shortcuts
 Press **F1** or click **? Help** in the sidebar. Search questions (try “missing matches”, “pick rate” or “bans”) and open full-size screenshots. The Help Center explains what each feature is useful for, shows examples, and includes troubleshooting. See HELP_FAQ.md for the same answers outside the app. Ctrl+A selects editable text; Ctrl+mouse wheel zooms, Ctrl+0 resets. Drag the sidebar/history dividers to resize.
 
 ## Installation and data
-Linux: install `python python-requests python-beautifulsoup4 python-pillow tk unzip` with your package manager. Close the app, extract `questa-tool-Linux-Update-v42.zip` over the existing `Deadlock-Draft-Scout` folder, and run `./launch.sh`. If needed, `./setup-browser.sh` installs Chromium for the fallback browser search.
+Linux: install `python python-requests python-beautifulsoup4 python-pillow tk unzip` with your package manager. Close the app, extract `questa-tool-Linux-Update-v43.zip` over the existing `Deadlock-Draft-Scout` folder, and run `./launch.sh`. If needed, `./setup-browser.sh` installs Chromium for the fallback browser search.
 
-Windows: extract `questa-tool-Windows-Update-v42.zip` over the existing app folder; launch `Launch-Questa-Tool.bat`. For fresh installations use Python 3.12+ and `Install-Windows.bat`. Native Windows execution is not verified in this build environment.
+Windows: extract `questa-tool-Windows-Update-v43.zip` over the existing app folder; launch `Launch-Questa-Tool.bat`. For fresh installations use Python 3.12+ and `Install-Windows.bat`. Native Windows execution is not verified in this build environment.
 
 Saved data is outside the app folder: Linux `~/.local/share/deadlock-draft-scout/scout.sqlite3`; Windows `%LOCALAPPDATA%\questa-tool\scout.sqlite3`. Close the app before backing up the database. Updates preserve it. v36 adds a team-to-match association table and migrates existing global player pools into team-specific settings; a copy of the previous pool map is kept in settings.
 

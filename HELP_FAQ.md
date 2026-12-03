@@ -148,7 +148,7 @@ Reports imports games, not exact drafts. To populate History, import the JSON ex
 
 ### Which view should I use?
 
-Open Draft → Draft Analytics. Hero overview answers “What do we pick, ban and win with most?” Pick / ban results answers “How do we perform when a particular draft action happens?” Use the second view to compare sides, our actions or theirs, and specific pick positions. Use All eligible data for broad results, or Complete drafts only for a consistent draft-only sample.
+Open Draft → Draft Analytics. Hero overview answers “What do we pick, ban and win with most?” Pick / ban results answers “How do we perform when a particular draft action happens?” Use the second view to compare sides, our actions or theirs, and specific pick positions. Use All available games for broad results, or Complete drafts only for a consistent draft-only sample.
 
 ### Why are bans or pick order missing?
 
@@ -159,13 +159,13 @@ For exact drafts:
 3. In q tool, select your team, then open Draft → History. Click New, then Import JSON and select the downloaded file.
 4. Under Details, enter the actual draft date (YYYY-MM-DD), opponent and both team names. Make sure the names match the sides shown in the draft; use your saved team name for your own side.
 5. Click Save draft. After the match, import its match link in Reports → Save + fetch. Reopen the saved draft, enter the Match ID / URL under Details, and click Save draft again.
-Open Draft → Draft Analytics and refresh. Use All eligible data or Complete drafts only. Ban rates and average pick position use only complete saved drafts; win rates by draft action also need a linked match result. If no export is available, leave the match as composition-only.
+Open Draft → Draft Analytics and refresh. Use All available games or Complete drafts only. Ban rates and average pick position use only complete saved drafts; win rates by draft action also need a linked match result. If no export is available, leave the match as composition-only.
 
 ### Pick rate or pick distribution?
 
 Pick rate counts games: picking Abrams in 2 of 3 games gives a 66.7% pick rate. Pick / ban distribution counts actions: 2 Abrams picks out of 18 total picks is 11.1% of all picks. Use pick rate to see how often a hero appears in games; use distribution to see how draft attention is divided.
 
-### What does WR vs team average (pp) mean?
+### What does Win rate vs team average (pp) mean?
 
 It is the difference between the selected win rate and the eligible team average, in percentage points. If your team wins 60% of games and wins 75% with Ivy, the difference is +15 pp. This does not prove Ivy caused those wins.
 
@@ -190,3 +190,9 @@ Ctrl+A selects editable text. Ctrl+mouse wheel changes zoom; Ctrl+0 resets it. D
 ### Will an update erase my team?
 
 The database is stored outside the application folder. Close q tool and back up scout.sqlite3 before updating. Linux: ~/.local/share/deadlock-draft-scout/. Windows: %LOCALAPPDATA%\questa-tool\. Extract updates over the existing app folder. Use Help → What’s new for patch notes; Don’t remind me turns automatic announcements off.
+
+## Updates & feedback
+
+**How do I update?** Click Check for updates in the sidebar. Open the release page, close q tool, back up your database and extract the new ZIP over the existing application folder.
+
+**How do I send private feedback?** Click Send feedback or visit https://tally.so/r/Z96K5v. Include your version and OS; Discord and screenshots are optional. Do not include private scrim data.
