@@ -68,7 +68,7 @@ Existing users: close the app, back up the local database and extract over the e
 **Want exact draft details?** Click **Export JSON** on the completed Statlocker draft page, then import the file in Draft → History. Link it to the played match after importing the match into Reports. Match-history imports alone contain final compositions and results, not the original ban and pick sequence. Missing draft information does not count as zero in ban or order statistics.
 
 ## Help, feedback & support
-
+**[Join the Discord](https://discord.gg/fFuA8xVBAQ)** — Get help, suggest features and follow development.
 **[Send private feedback](https://tally.so/r/Z96K5v)** — report a bug, suggest a feature or share usability feedback without posting publicly.
 
 - [Getting started](GETTING_STARTED.md) — setup and first workflow
