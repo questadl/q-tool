@@ -14,7 +14,7 @@ Research an opponent, understand your own team, prepare a draft and review what 
 
 Search by Statlocker team name, paste player profile links, or scout one side of a match. See core players and substitutes separately, alongside their reported ranks, most-played heroes and win rates. Export a scouting image to share with the team.
 
-![Scout report with fictional player data](media/scout.png)
+![Scout report with example player data and real hero portraits](media/scout.png)
 
 ### 02 · Import your team's history
 
@@ -32,17 +32,17 @@ Review player statistics, filter by hero, player, game or date, and build a cust
 
 Set up each player's playable heroes. Drag heroes onto players to assign them, reserve flexible picks, and mark enemy picks or bans. Availability updates as the draft changes, so you can see who can still play a hero and whether the composition remains assignable.
 
-![Live Draft Tool with player pools and assignment slots](media/draft-tool.png)
+![Live Draft Tool with hero portraits, player pools and assignments](media/draft-tool.png)
 
 ### 05 · Review drafts and improve priorities
 
 Save exact drafts from Statlocker, add notes alongside individual picks or bans, and export the annotated draft as a dated PNG. Use Draft Analytics to explore hero priorities, win rates, recorded bans and pick-order outcomes.
 
-![Saved draft history and annotations](media/draft-history.png)
+![Saved draft history with character portraits and annotations](media/draft-history.png)
 
 ![Draft analytics table and customizable charts](media/draft-analytics.png)
 
-*Screenshots are from the desktop client with fictional demonstration data. Hero portraits are represented by initials in the offline demo; live artwork depends on availability.*
+*Screenshots captured directly in q tool using fictional team and player statistics and original Deadlock hero artwork. No private scrim data is shown.*
 
 ## Download & install
 
