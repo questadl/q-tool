@@ -1,0 +1,43 @@
+q tool — Proprietary Software License
+Copyright © 2026 Questa. All rights reserved.
+
+q tool is proprietary software, not open-source software. This license applies to
+Questa's own protectable contributions to q tool, including application code,
+documentation, and original branding, except where separate notices apply.
+
+1. Permitted use. You may download an authorized release, install and run it on
+your devices, make reasonable backup copies for your own use, and use its features
+for personal play, team coaching, and internal esports analysis (including paid
+coaching). You may share your own exported reports and draft images, subject to
+applicable third-party rights and privacy obligations. You may share the official
+download link with others.
+
+2. Restrictions. Except with prior written permission from Questa or as permitted
+by applicable law, you may not redistribute the software or its source, publish
+modified builds, sell or sublicense copies, incorporate its code or original
+assets into another product, or reverse engineer or decompile it. You may not
+remove applicable copyright or license notices or misrepresent authorship.
+Publication or delivery of readable source does not grant an open-source license.
+Nothing here limits rights that cannot legally be restricted, or permissions
+expressly granted under applicable third-party licenses or platform terms.
+
+3. Ownership. The software is licensed, not sold. Questa reserves all rights in
+Questa's contributions not expressly granted here. No ownership of third-party
+software, game art, trademarks, API data, or user-created content is asserted.
+Third-party components remain subject to their own terms; see THIRD_PARTY_NOTICES.md.
+
+4. Termination. Permission under this license ends if you materially violate its
+terms. On termination, stop using and remove unauthorized copies, except where
+applicable law provides otherwise. Rights under separate third-party licenses
+are unaffected.
+
+5. Disclaimer. To the maximum extent permitted by law, the software is provided
+AS IS, without warranties of any kind, including merchantability, fitness for a
+particular purpose, non-infringement, accuracy or availability. To the maximum
+extent permitted by law, Questa is not liable for indirect, incidental, special,
+consequential or punitive damages, or lost data, profits or opportunities arising
+from use of the software. Nothing excludes liability that cannot lawfully be
+excluded or restricts mandatory consumer rights.
+
+For permission requests, contact Questa through the official project's GitHub
+repository. Do not post private data in public issues.

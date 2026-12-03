@@ -1,0 +1,70 @@
+# q tool v42 — Quick start
+
+## 1. Create a team
+Open **Create team** at the top left and select **Add new team**. Enter the team name and the six active players’ Statlocker profile URLs or Steam account IDs, one per line. Click **Save & find history**.
+
+![Create team — example roster](assets/help/create-team.png)
+
+## 2. Import the team's history
+In **Reports → Find team history**, choose **All matches** or **Customs only**. Blank dates mean all available history. Click **Scan & preview**, then confirm. The app looks for games where the six saved players appeared on the same side and verifies their rosters. Historical availability depends on the data provider.
+
+![Find team history](assets/help/find-history.png)
+
+## 3. Review games and keep data current
+In **Reports**, double-click a game to open **Team Analytics → Match detail**. The side selector lets you inspect either roster. Use **All games** to return to the team dashboard. Right-click a report to edit notes, open Statlocker or refresh stats. Use date, result, status and side filters or click a column header to sort.
+
+![Reports](assets/help/reports.png)
+
+![Match detail](assets/help/match-detail.png)
+
+- **Refresh history** repeats the last history search for the active team, including refreshing existing matches.
+- **Manual match import → Save + fetch** accepts match IDs and URLs. Resubmitting a match updates that same record on success. Failed refreshes retain prior stats.
+- **More** contains retry, JSON import, notes/link and remove actions. Removal hides the game for that profile; it does not delete the canonical match data.
+
+## 4. Manage several teams
+Use the top-left dropdown → **Add new team** to add another roster, or select a saved team. Reports, Team Analytics, Draft History, draft statistics and hero pools follow the selected team. A match is stored once even when both teams are coached in this app; canonical match notes and scouting player notes are shared. Older unmatched drafts are retained in the original default profile where possible. Review the names on older drafts before using draft analytics.
+
+## 5. Scout opponents
+Search a full Statlocker team name, paste player profile links/IDs, or use **Scout match link** to choose a match side. Scout is independent of the active team. **Share PNG** exports the board. Scout win rates use ranked and private-lobby data, while displayed ranks are Valve rank from the last reported ranked match, not Statlocker PP.
+
+![Scout](assets/help/scout.png)
+
+## 6. Use Team Analytics
+Filter by game, hero and dates; click **Apply filters**. **Player averages** gives a summary, **All stats** provides detailed comparisons, and **Charts → Add data** creates custom charts. Choose a metric and chart type, remove with ×, and hover a donut segment or legend to inspect its name, count and share. **Export XLSX** exports a workbook. Missing statistics are not zero.
+
+## 7. Draft review and live draft
+Bulk match import is enough for final hero picks, win rates and player performance. For exact pick order and bans, save the original draft as soon as it finishes.
+
+For exact drafts:
+1. Finish the draft on the Statlocker draft page.
+2. Click Export JSON there and save the downloaded file. Do this as soon as the draft ends. The match history or match summary page does not have this export.
+3. In q tool, select your team, then open Draft → History. Click New, then Import JSON and select the downloaded file.
+4. Under Details, enter the actual draft date (YYYY-MM-DD), opponent and both team names. Make sure the names match the sides shown in the draft; use your saved team name for your own side.
+5. Click Save draft. After the match, import its match link in Reports → Save + fetch. Reopen the saved draft, enter the Match ID / URL under Details, and click Save draft again.
+
+Search or expand date folders; type annotations beside picks or bans. PNG exports include the date and annotations.
+
+![Draft History](assets/help/draft-history.png)
+
+In **Draft Tool**, use **Edit** to set each player's hero pool. **Select / drag** selects a hero and highlights eligible players. Drag to a player card or slot to assign. **Details** shows assignment consequences. **Our pick** reserves without assigning (gold dot); click again to release an unassigned pick. **Their pick** (blue X) and **Ban** (red X) toggle availability. Green check means assigned; numbers indicate eligible players. Undo reverses actions; Reset clears live picks/bans, not pools.
+
+## 8. Understand draft statistics
+- **Pick rate**: games with a hero / eligible games. **Win rate**: wins / known results with the hero.
+- **Ban rate**, presence and average pick position use complete recorded drafts, not composition-only matches.
+- **Draft → Draft Analytics → Hero overview** shows frequency and performance. **Pick / ban results** lets you choose side, actor, action and order. Pick-order and ban outcomes require linked complete drafts and known results; unordered picks can use verified final lineups.
+- **WR vs team average (pp)**: conditional win rate minus eligible baseline, in percentage points (75% − 60% = +15 pp). Association is not causation.
+- **Pick / ban distribution**: share of action events, not share of games (2 out of 18 actions = 11.1%). Use **?** for graph definitions.
+
+## 9. Help and shortcuts
+Press **F1** or click **? Help** in the sidebar. Search questions (try “missing matches”, “pick rate” or “bans”) and open full-size screenshots. The Help Center explains what each feature is useful for, shows examples, and includes troubleshooting. See HELP_FAQ.md for the same answers outside the app. Ctrl+A selects editable text; Ctrl+mouse wheel zooms, Ctrl+0 resets. Drag the sidebar/history dividers to resize.
+
+## Installation and data
+Linux: install `python python-requests python-beautifulsoup4 python-pillow tk unzip` with your package manager. Close the app, extract `questa-tool-Linux-Update-v42.zip` over the existing `Deadlock-Draft-Scout` folder, and run `./launch.sh`. If needed, `./setup-browser.sh` installs Chromium for the fallback browser search.
+
+Windows: extract `questa-tool-Windows-Update-v42.zip` over the existing app folder; launch `Launch-Questa-Tool.bat`. For fresh installations use Python 3.12+ and `Install-Windows.bat`. Native Windows execution is not verified in this build environment.
+
+Saved data is outside the app folder: Linux `~/.local/share/deadlock-draft-scout/scout.sqlite3`; Windows `%LOCALAPPDATA%\questa-tool\scout.sqlite3`. Close the app before backing up the database. Updates preserve it. v36 adds a team-to-match association table and migrates existing global player pools into team-specific settings; a copy of the previous pool map is kept in settings.
+
+Patch announcements: choose Not now for this version, or Don't remind me for all future automatic announcements. Help → What’s new remains available. Multi-match imports show a focused progress screen until completion; do not close the app while importing unless necessary.
+
+Branding update: on Linux run ./install-desktop.sh to refresh the installed icon. On Windows rerun Install-Windows.bat to refresh shortcuts. If a pinned taskbar icon is cached, unpin and pin the refreshed shortcut. The database location is unchanged.

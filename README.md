@@ -1,0 +1,83 @@
+<div align="center">
+  <img src="media/logo.png" alt="Illustrated cat taking coaching notes" width="120" />
+  <h1>q tool</h1>
+  <p><b>Deadlock scouting, drafting and team analytics.</b></p>
+  <p>Built for competitive coaches and teams.</p>
+  <p><a href="https://github.com/questadl/q-tool/releases/tag/v42">Download v42</a> · <a href="GETTING_STARTED.md">Quick start</a> · <a href="HELP_FAQ.md">Help & FAQ</a> · <a href="https://ko-fi.com/questadl">Support on Ko-fi</a></p>
+</div>
+
+## Built for your next scrim
+
+Research an opponent, understand your own team, prepare a draft and review what happened — all from one desktop workspace. q tool brings the information a Deadlock coach needs into a single place, without requiring players to manually collect every match link.
+
+### 01 · Scout the opponent
+
+Search by Statlocker team name, paste player profile links, or scout one side of a match. See core players and substitutes separately, alongside their reported ranks, most-played heroes and win rates. Export a scouting image to share with the team.
+
+![Scout report with fictional player data](media/scout.png)
+
+### 02 · Import your team's history
+
+Create a team with six Steam IDs or Statlocker profile links, then select **Find team history**. q tool searches the available player histories for matches where all six teammates were on the same side. Filter by date and match type, preview the results and import them together. Refresh later to find new games; existing match IDs are updated rather than duplicated.
+
+![Reports with a team match library](media/reports.png)
+
+### 03 · Find patterns in your performance
+
+Review player statistics, filter by hero, player, game or date, and build a custom dashboard with bar and donut charts. Double-click a saved match in Reports to open its detailed statistics inside Team Analytics.
+
+![Custom analytics charts and win-loss breakdown](media/team-analytics.png)
+
+### 04 · Draft with your actual hero pools
+
+Set up each player's playable heroes. Drag heroes onto players to assign them, reserve flexible picks, and mark enemy picks or bans. Availability updates as the draft changes, so you can see who can still play a hero and whether the composition remains assignable.
+
+![Live Draft Tool with player pools and assignment slots](media/draft-tool.png)
+
+### 05 · Review drafts and improve priorities
+
+Save exact drafts from Statlocker, add notes alongside individual picks or bans, and export the annotated draft as a dated PNG. Use Draft Analytics to explore hero priorities, win rates, recorded bans and pick-order outcomes.
+
+![Saved draft history and annotations](media/draft-history.png)
+
+![Draft analytics table and customizable charts](media/draft-analytics.png)
+
+*Screenshots are from the desktop client with fictional demonstration data. Hero portraits are represented by initials in the offline demo; live artwork depends on availability.*
+
+## Download & install
+
+**[Windows and Linux release — v42](https://github.com/questadl/q-tool/releases/tag/v42)**
+
+Use the platform ZIP in the release assets, not the automatically generated GitHub Source code archive (this repository contains documentation only).
+
+| Platform | First installation |
+| --- | --- |
+| Windows 10/11 | Extract the Windows ZIP into a permanent folder. Install Python 3.12+ with Tcl/Tk if needed. Run `Install-Windows.bat`, then `Launch-Questa-Tool.bat`. |
+| Linux (Arch / EndeavourOS) | Install Python, Tk, Requests, Beautiful Soup, Pillow and unzip. Extract the Linux ZIP and run `./launch.sh` from `Deadlock-Draft-Scout`. |
+
+Existing users: close the app, back up the local database and extract over the existing application folder. To refresh Linux desktop/taskbar icons, run `./install-desktop.sh`. On Windows, rerun the installer to refresh shortcuts; pinned icons may need to be unpinned and pinned again. See [Quick start](GETTING_STARTED.md) for details.
+
+### Start here
+
+1. Select **Add new team** in the top-left team menu and enter six player profile links or Steam IDs.
+2. Choose **Save & find history**, select the desired match type and dates, then scan and confirm the import.
+3. Open Team Analytics or Scout, or head to Draft to configure hero pools. Press **F1** for the built-in illustrated help.
+
+**Want exact draft details?** Click **Export JSON** on the completed Statlocker draft page, then import the file in Draft → History. Link it to the played match after importing the match into Reports. Match-history imports alone contain final compositions and results, not the original ban and pick sequence. Missing draft information does not count as zero in ban or order statistics.
+
+## Help, feedback & support
+
+- [Getting started](GETTING_STARTED.md) — setup and first workflow
+- [FAQ](HELP_FAQ.md) — practical answers to common questions
+- [Changelog](CHANGELOG.md) — release history
+- [Report a bug or suggest a feature](https://github.com/questadl/q-tool/issues) — include your version, OS and reproduction steps; do not attach private databases or unredacted logs.
+
+If q tool helps your team, you can support its development on **[Ko-fi](https://ko-fi.com/questadl)**. Thanks for using it and sharing feedback.
+
+## Ownership & data
+
+Copyright © 2026 Questa. All rights reserved. **Proprietary software — not open source.** Authorized downloads are licensed for personal use and team coaching, including paid coaching; redistribution and reuse of proprietary contributions require permission except as permitted by law. See [license](LICENSE.txt).
+
+Team data is stored locally. This is an independent, unofficial project, not endorsed by Valve, Statlocker or Deadlock API. Third-party data and assets remain subject to their respective terms and rights. Read [privacy](PRIVACY.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
+
+v42 is a preview release; native Windows validation is outstanding. Live data coverage depends on upstream services. Automatic updates are not yet implemented. The current Python packages include readable application code.

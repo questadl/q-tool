@@ -1,0 +1,192 @@
+# q tool — Help Center
+
+Start with Getting started. Search for a question or term.
+
+## Getting started
+
+### What is q tool for?
+
+Prepare for opponents, review your scrims and plan drafts without spreadsheets or collecting hundreds of links. Start with your team history; save exact drafts separately only if you want pick order and bans.
+
+### 1. Create your team
+
+1. Open the top-left team menu and choose Add new team.
+2. Enter your team name and six unique player profile links or Steam IDs, one per line (not the coach).
+3. Click Save & find history.
+
+### 2. Import your games
+
+1. In Reports, click Find team history.
+2. Choose Customs only for scrims, or All matches. Enter a date range or leave both dates blank for all available games.
+3. Click Scan & preview and confirm. Only games with all six players on the same side qualify.
+4. Use Refresh history after your next scrim.
+
+### Do I need to save every draft?
+
+No. Bulk match import is enough for player stats, final hero picks and win rates. To analyze bans and pick order, use Export JSON on the completed Statlocker draft page. See Draft History for the exact steps. Missing draft data never counts as zero bans.
+
+### What should I do before and after a scrim?
+
+Before: Scout the opponent, then set up hero pools in Draft Tool. After: save the Statlocker draft JSON if you want exact draft data, refresh Reports and review Team Analytics. Double-click a game in Reports to open its detailed stats.
+
+## Teams & rosters
+
+### How do I add, switch or edit teams?
+
+Open the top-left team menu → Add new team to add a roster. Select a saved team in that menu to switch its Reports, Team Analytics, Draft History, draft analytics and hero pools. Click the pencil to edit its name or roster. Scout is independent. A match is stored once even if two coached teams played each other; match notes are shared.
+
+### Why did a game with a substitute not appear?
+
+Automatic import requires the exact six saved players. To add a game with a sub:
+1. Copy its Statlocker match link.
+2. Select the correct team, open Reports and paste the link into Manual match import.
+3. Click Save + fetch. Check the assigned side and roster; games without a clear team match cannot contribute reliable team stats.
+
+## Scout
+
+### How do I find a team or a player?
+
+See which heroes opponents play most and how they perform. Use the report to prepare target bans and discuss likely picks. A high win rate over two games is not as informative as one over many games.
+1. Search the full opponent team name with Search team on Statlocker.
+2. If it is not found, paste their Statlocker profile links or Steam IDs and click Fetch players. Players and subs are grouped when using team search.
+3. For a match roster, click Scout match link, paste the URL, select a side and fetch. Share PNG exports the board.
+
+### Why is a rank or win rate different from Statlocker?
+
+Scout win rates use ranked and private-lobby matches. The displayed rank is the last reported Valve rank, not Statlocker PP. The data source may have incomplete or older records. Check the number of games before comparing hero win rates.
+
+## Reports
+
+### Why did my import find no games?
+
+1. Check the top-left team and use the pencil to verify all six player IDs.
+2. Open Find team history, clear both dates and select All matches.
+3. Click Scan & preview. If a player was substituted, use Manual match import instead. Only matches recorded by the data provider can be found.
+
+### How do I add or refresh games?
+
+Use Refresh history to repeat the last team scan. For specific games, paste one or more match IDs or links into Manual match import and click Save + fetch. Existing match IDs update the same record; notes and linked drafts are kept. Failed refreshes retain previous stats.
+
+### How do I find a particular game?
+
+Use the date, side, result and status filters. Click a column heading to change its sort order. Double-click a loaded match to open Match detail in Team Analytics. Right-click a row for notes, Statlocker or refresh.
+
+### Why are some games Unloaded?
+
+The ID is saved but stats have not arrived.
+1. Select the game and use More → Refresh selected match, or More → Retry unloaded games.
+2. Check your internet connection. If the match is still unavailable, try again later; the provider may not have recorded it.
+
+## Team Analytics
+
+### What can I learn about my team?
+
+Compare player averages across games to spot patterns. For example, compare souls per minute and objective damage when a player uses different heroes. Use results as a starting point for review, not a player ranking. Souls per minute shows farming pace; damage per minute shows damage output; objective damage shows pressure on structures. Compare players in similar roles and heroes.
+
+### How can I review a single game?
+
+Double-click it in Reports. Match detail shows the recorded game stats and allows switching sides. Choose All games when you want to go back to team-wide statistics. For team-wide review, use match, hero and date filters, then Apply filters. Player averages is a summary; All stats is the detailed table.
+
+### How can I make or share graphs?
+
+Open Charts → Add data, choose a metric and a chart type. Use X to remove a graph. Hover over a donut slice or its legend for the name, count and share. Export XLSX saves a spreadsheet.
+
+### Why is a statistic blank?
+
+1. Check the active team and clear match, date and hero filters. Click Apply filters.
+2. In Reports, check that the games are Loaded and assigned to the right side.
+3. Refresh unloaded games. If a value is still blank, the provider did not supply it; blank is not zero.
+
+## Draft Tool
+
+### How do I set up my players?
+
+Keep track of who can play each hero as picks and bans happen. It helps you keep flexible picks open without accidentally leaving another teammate without a hero.
+1. Open Draft → Draft Tool.
+2. Click Edit on each player card and select their playable heroes.
+3. Click Done editing. Pools are saved for the selected team.
+
+### How do I pick and assign a hero?
+
+Use Select / drag. Click a portrait to show the eligible players, or drag it onto a player card or assignment slot to pick and assign it in one step. You can also search for a hero, select a player and click Assign. For a flex pick, choose Our pick and click the hero to reserve it without assigning. Return to Select / drag when ready. The count shows eligible players; Details explains which options an assignment would close.
+
+### How do I mark enemy picks and bans?
+
+Choose Their pick or Ban, then click a hero. Blue X means an enemy pick; red X means banned. Click the same hero in that mode to undo. Return to Select / drag when finished. Gold dot means our reserved pick; green check means assigned.
+
+### Why is a hero grey or unavailable?
+
+1. Click the hero in Select / drag and check Details for eligible players.
+2. Check whether it is banned, picked by the enemy or needed by another reserved hero.
+3. Check player pools or undo a reservation/assignment if appropriate. When all player slots are reserved, other heroes become unavailable.
+
+### How do I undo a mistake?
+
+Undo reverses the most recent draft change. The × on a player assignment frees that player but keeps the hero reserved. To remove an unassigned reservation, choose Our pick and click it again. Reset clears the entire live draft without changing hero pools.
+
+## Draft History
+
+### How do I save and link a draft?
+
+For exact drafts:
+1. Finish the draft on the Statlocker draft page.
+2. Click Export JSON there and save the downloaded file. Do this as soon as the draft ends. The match history or match summary page does not have this export.
+3. In q tool, select your team, then open Draft → History. Click New, then Import JSON and select the downloaded file.
+4. Under Details, enter the actual draft date (YYYY-MM-DD), opponent and both team names. Make sure the names match the sides shown in the draft; use your saved team name for your own side.
+5. Click Save draft. After the match, import its match link in Reports → Save + fetch. Reopen the saved draft, enter the Match ID / URL under Details, and click Save draft again.
+This adds bans and pick order; linking a loaded match adds the result for draft outcome analysis.
+
+### Can I find and annotate old drafts?
+
+Browse the date folders or search for an opponent, hero or note. Type notes beside individual picks and bans. Export PNG to share the draft with its date and annotations.
+
+### Why are imported games missing here?
+
+Reports imports games, not exact drafts. To populate History, import the JSON exported from the completed Statlocker draft page using the steps above. If you never saved the draft and cannot reopen its page, the match summary cannot recreate the order. You can still use its composition and performance stats.
+
+## Draft statistics
+
+### Which view should I use?
+
+Open Draft → Draft Analytics. Hero overview answers “What do we pick, ban and win with most?” Pick / ban results answers “How do we perform when a particular draft action happens?” Use the second view to compare sides, our actions or theirs, and specific pick positions. Use All eligible data for broad results, or Complete drafts only for a consistent draft-only sample.
+
+### Why are bans or pick order missing?
+
+Bulk match history contains final heroes and results, not the exact draft. To fix this, save a complete draft:
+For exact drafts:
+1. Finish the draft on the Statlocker draft page.
+2. Click Export JSON there and save the downloaded file. Do this as soon as the draft ends. The match history or match summary page does not have this export.
+3. In q tool, select your team, then open Draft → History. Click New, then Import JSON and select the downloaded file.
+4. Under Details, enter the actual draft date (YYYY-MM-DD), opponent and both team names. Make sure the names match the sides shown in the draft; use your saved team name for your own side.
+5. Click Save draft. After the match, import its match link in Reports → Save + fetch. Reopen the saved draft, enter the Match ID / URL under Details, and click Save draft again.
+Open Draft → Draft Analytics and refresh. Use All eligible data or Complete drafts only. Ban rates and average pick position use only complete saved drafts; win rates by draft action also need a linked match result. If no export is available, leave the match as composition-only.
+
+### Pick rate or pick distribution?
+
+Pick rate counts games: picking Abrams in 2 of 3 games gives a 66.7% pick rate. Pick / ban distribution counts actions: 2 Abrams picks out of 18 total picks is 11.1% of all picks. Use pick rate to see how often a hero appears in games; use distribution to see how draft attention is divided.
+
+### What does WR vs team average (pp) mean?
+
+It is the difference between the selected win rate and the eligible team average, in percentage points. If your team wins 60% of games and wins 75% with Ivy, the difference is +15 pp. This does not prove Ivy caused those wins.
+
+### Why do win rates or game counts look different?
+
+If all eligible games were wins, every recorded pick has 100% win rate. Import more games, including losses, and use the minimum sample filter. Each metric uses only games with the required data: 20 bans in 35 complete drafts is 57.1%, even if 100 matches are loaded. Linked drafts do not count as extra games.
+
+## Troubleshooting
+
+### Why are images or hero portraits missing?
+
+Check your internet connection. In Draft Tool, use Reload art. Images may not be available from the provider; the app can show initials in their place.
+
+### What if an import is taking a while?
+
+Large imports need multiple network requests. Wait for the progress screen to finish; completed matches are saved individually. If a refresh fails, the previous saved statistics are kept. Retry later rather than launching another import.
+
+### How do I make the app easier to read?
+
+Ctrl+A selects editable text. Ctrl+mouse wheel changes zoom; Ctrl+0 resets it. Drag the sidebar or History divider to resize. F1 opens Help. Use the window maximize button for dense tables.
+
+### Will an update erase my team?
+
+The database is stored outside the application folder. Close q tool and back up scout.sqlite3 before updating. Linux: ~/.local/share/deadlock-draft-scout/. Windows: %LOCALAPPDATA%\questa-tool\. Extract updates over the existing app folder. Use Help → What’s new for patch notes; Don’t remind me turns automatic announcements off.
