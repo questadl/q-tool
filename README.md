@@ -14,35 +14,37 @@ Research an opponent, understand your own team, prepare a draft and review what 
 
 Search by Statlocker team name, paste player profile links, or scout one side of a match. See core players and substitutes separately, alongside their reported ranks, most-played heroes and win rates. Export a scouting image to share with the team.
 
-![Scout report with example player data and real hero portraits](media/scout.png)
+![Scout: team search, player profile input, and hero statistics](media/scout.png)
 
 ### 02 · Import your team's history
 
 Create a team with six Steam IDs or Statlocker profile links, then select **Find team history**. q tool searches the available player histories for matches where all six teammates were on the same side. Filter by date and match type, preview the results and import them together. Refresh later to find new games; existing match IDs are updated rather than duplicated.
 
-![Reports with a team match library](media/reports.png)
+![Reports: history import, match filters, and match review](media/reports.png)
 
 ### 03 · Find patterns in your performance
 
 Review player statistics, filter by hero, player, game or date, and build a custom dashboard with bar and donut charts. Double-click a saved match in Reports to open its detailed statistics inside Team Analytics.
 
-![Custom analytics charts and win-loss breakdown](media/team-analytics.png)
+![Team Analytics: filters, player comparisons, and custom charts](media/team-analytics.png)
 
 ### 04 · Draft with your actual hero pools
 
 Set up each player's playable heroes. Drag heroes onto players to assign them, reserve flexible picks, and mark enemy picks or bans. Availability updates as the draft changes, so you can see who can still play a hero and whether the composition remains assignable.
 
-![Live Draft Tool with hero portraits, player pools and assignments](media/draft-tool.png)
+![Draft Tool: hero pools, player assignments, and remaining hero availability](media/draft-tool.png)
 
 ### 05 · Review drafts and improve priorities
 
 Save exact drafts from Statlocker, add notes alongside individual picks or bans, and export the annotated draft as a dated PNG. Use Draft Analytics to explore hero priorities, win rates, recorded bans and pick-order outcomes.
 
-![Saved draft history with character portraits and annotations](media/draft-history.png)
+![Draft History: date folders, JSON import, and inline annotations](media/draft-history.png)
 
-![Draft analytics table and customizable charts](media/draft-analytics.png)
+![Draft Analytics: data filters, hero statistics, and custom charts](media/draft-analytics.png)
 
 *Screenshots captured directly in q tool using fictional team and player statistics and original Deadlock hero artwork. No private scrim data is shown.*
+
+*Actual q tool desktop screenshots using fictional demonstration data and genuine hero artwork. Gold numbered callouts highlight key controls; the callouts are documentation overlays, not part of the application.*
 
 ## Download & install
 
