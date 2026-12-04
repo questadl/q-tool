@@ -122,7 +122,7 @@ Choose Their pick or Ban, then click a hero. Blue X means an enemy pick; red X m
 
 ### How do I undo a mistake?
 
-Undo reverses the most recent draft change. The × on a player assignment frees that player but keeps the hero reserved. To remove an unassigned reservation, choose Our pick and click it again. Reset clears the entire live draft without changing hero pools.
+Undo reverses the most recent draft change. The × on a player assignment removes that pick and frees the player, restoring eligible heroes. Other picks and bans stay in place. To remove an unassigned reservation, choose Our pick and click it again. Reset clears the entire live draft without changing hero pools.
 
 ## Draft History
 
@@ -189,10 +189,18 @@ Ctrl+A selects editable text. Ctrl+mouse wheel changes zoom; Ctrl+0 resets it. D
 
 ### Will an update erase my team?
 
-The database is stored outside the application folder. Close q tool and back up scout.sqlite3 before updating. Linux: ~/.local/share/deadlock-draft-scout/. Windows: %LOCALAPPDATA%\questa-tool\. Extract updates over the existing app folder. Use Help → What’s new for patch notes; Don’t remind me turns automatic announcements off.
+The database is stored outside the application folder. Close q tool and back up scout.sqlite3 before updating. Linux: ~/.local/share/deadlock-draft-scout/. Windows: %LOCALAPPDATA%\questa-tool\. Use the verified in-app update when available, or install manually with the appropriate platform package. Use Help → What’s new for patch notes; Don’t remind me turns automatic announcements off.
 
 ## Updates & feedback
 
-**How do I update?** Click Check for updates in the sidebar. Open the release page, close q tool, back up your database and extract the new ZIP over the existing application folder.
+**How do I update?** Click Check for updates in the sidebar. Download and verify the platform update, then confirm installation. If no compatible verified asset is available, open the release page and install manually after backing up your data.
 
 **How do I send private feedback?** Click Send feedback or visit https://tally.so/r/Z96K5v. Include your version and OS; Discord and screenshots are optional. Do not include private scrim data.
+
+## v45 recovery and workflow
+
+See [Quick start](GETTING_STARTED.md#whats-new-in-v45) for new controls. Backups are stored in the `backups` directory beside the database (up to 14 snapshots); an existing database is backed up once per day when opening it. Use Help → Recovery & diagnostics to create a fresh one. To restore a database, close every app instance, preserve the current database and its `-wal` / `-shm` files elsewhere, then copy the selected backup to `scout.sqlite3` without leaving old WAL/SHM files beside it.
+
+Linux application rollback: close the app and rename the current `Deadlock-Draft-Scout` folder to a different name, then rename the retained `.q-tool-rollback-*` folder back to `Deadlock-Draft-Scout`. The shared local database is not automatically rolled back. Windows: reinstall an earlier trusted installer if needed; manually restore the database backup only if required.
+
+Cancel imports from the loading card or history scan dialog. The current network request or match may need to finish first, and completed match saves are retained.

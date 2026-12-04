@@ -3,7 +3,7 @@
   <h1>q tool</h1>
   <p><b>Deadlock scouting, drafting and team analytics.</b></p>
   <p>Built for competitive coaches and teams.</p>
-  <p><a href="https://github.com/questadl/q-tool/releases/tag/v43">Download v43</a> · <a href="GETTING_STARTED.md">Quick start</a> · <a href="HELP_FAQ.md">Help & FAQ</a> · <a href="https://ko-fi.com/questadl">Support on Ko-fi</a></p>
+  <p><a href="https://github.com/questadl/q-tool/releases/tag/v45">Download v45</a> · <a href="GETTING_STARTED.md">Quick start</a> · <a href="HELP_FAQ.md">Help & FAQ</a> · <a href="https://ko-fi.com/questadl">Support on Ko-fi</a></p>
 </div>
 
 ## Built for your next scrim
@@ -48,13 +48,15 @@ Save exact drafts from Statlocker, add notes alongside individual picks or bans,
 
 ## Download & install
 
-**[Windows and Linux release — v43](https://github.com/questadl/q-tool/releases/tag/v43)**
+**[Download Windows installer (.exe)](https://github.com/questadl/q-tool/releases/download/v45/q-tool-Setup-v45.exe)** — Windows 10/11, 64-bit. No separate Python installation required.
 
-Use the platform ZIP in the release assets, not the automatically generated GitHub Source code archive (this repository contains documentation only).
+**[Windows and Linux release — v45](https://github.com/questadl/q-tool/releases/tag/v45)**
+
+Use the Windows installer or Linux ZIP in the release assets, not the automatically generated GitHub Source code archive (this repository contains documentation only).
 
 | Platform | First installation |
 | --- | --- |
-| Windows 10/11 | Extract the Windows ZIP into a permanent folder. Install Python 3.12+ with Tcl/Tk if needed. Run `Install-Windows.bat`, then `Launch-Questa-Tool.bat`. |
+| Windows 10/11 | Run the Windows installer above, then launch q tool from Start or the desktop. |
 | Linux (Arch / EndeavourOS) | Install Python, Tk, Requests, Beautiful Soup, Pillow and unzip. Extract the Linux ZIP and run `./launch.sh` from `Deadlock-Draft-Scout`. |
 
 Existing users: close the app, back up the local database and extract over the existing application folder. To refresh Linux desktop/taskbar icons, run `./install-desktop.sh`. On Windows, rerun the installer to refresh shortcuts; pinned icons may need to be unpinned and pinned again. See [Quick start](GETTING_STARTED.md) for details.
@@ -66,6 +68,10 @@ Existing users: close the app, back up the local database and extract over the e
 3. Open Team Analytics or Scout, or head to Draft to configure hero pools. Press **F1** for the built-in illustrated help.
 
 **Want exact draft details?** Click **Export JSON** on the completed Statlocker draft page, then import the file in Draft → History. Link it to the played match after importing the match into Reports. Match-history imports alone contain final compositions and results, not the original ban and pick sequence. Missing draft information does not count as zero in ban or order statistics.
+
+## v45 — Stability & Quality of Life
+
+Local backups and draft recovery, import cancellation, Undo/Redo, analytics presets, scrim blocks, opponent preparation and verified update installation. See the [changelog](CHANGELOG.md) for details.
 
 ## Help, feedback & support
 **[Join the Discord](https://discord.gg/fFuA8xVBAQ)** — Get help, suggest features and follow development.
@@ -84,4 +90,4 @@ Copyright © 2026 Questa. All rights reserved. **Proprietary software — not op
 
 Team data is stored locally. This is an independent, unofficial project, not endorsed by Valve, Statlocker or Deadlock API. Third-party data and assets remain subject to their respective terms and rights. Read [privacy](PRIVACY.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
-v43 is a preview release; native Windows validation is outstanding. Live data coverage depends on upstream services. The app checks for new releases on startup and from the sidebar. Installation is manual. The current Python packages include readable application code.
+v45 is a preview release. Live data depends on upstream services. The Windows installer is unsigned. q tool checks GitHub for new releases and supports confirmed, verified updates for compatible assets. Linux packages include readable Python application code.

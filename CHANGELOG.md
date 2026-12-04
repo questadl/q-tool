@@ -1,3 +1,20 @@
+# v45 — Stability and quality of life
+
+- Consistent charcoal-and-gold dialog styling, including scrim blocks, presets, report editors, date pickers and update progress.
+- Verified daily local SQLite backups, manual backups and local-only diagnostics.
+- Atomic draft autosave, recovery, Undo/Redo and keyboard shortcuts. Preserves the v44 assignment-removal fix.
+- Explain unavailable heroes; keep draft history consistent with pool changes.
+- Cancellable match/history imports, progress, bounded HTTP retries and clearer service errors.
+- Single-instance protection, saved window size and existing persistent zoom.
+- Named analytics presets, scrim blocks and opponent preparation reports, all locally scoped.
+- Opt-in verified update download and installation. Windows opens the installer; Linux retains the previous app folder using atomic exchange. Manual download remains available.
+- Updated Windows build verification and release workflow.
+
+# v44 — Draft assignment fix
+
+- Removing an assigned pick with × now releases the hero reservation and restores eligible hero choices immediately.
+- Other picks, enemy picks, bans and saved hero pools stay intact. Undo still restores the previous draft state.
+
 # v43 — Updates and feedback
 
 - Check for new releases on startup or from the sidebar.
