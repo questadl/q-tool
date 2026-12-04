@@ -3,7 +3,7 @@
   <h1>q tool</h1>
   <p><b>Deadlock scouting, drafting and team analytics.</b></p>
   <p>Built for competitive coaches and teams.</p>
-  <p><a href="https://github.com/questadl/q-tool/releases/tag/v46">Download v46</a> · <a href="GETTING_STARTED.md">Quick start</a> · <a href="HELP_FAQ.md">Help & FAQ</a> · <a href="https://discord.gg/fFuA8xVBAQ">Join Discord</a> · <a href="https://ko-fi.com/questadl">Support on Ko-fi</a></p>
+  <p><a href="https://github.com/questadl/q-tool/releases/tag/v47">Download v47</a> · <a href="GETTING_STARTED.md">Quick start</a> · <a href="HELP_FAQ.md">Help & FAQ</a> · <a href="https://discord.gg/fFuA8xVBAQ">Join Discord</a> · <a href="https://ko-fi.com/questadl">Support on Ko-fi</a></p>
 </div>
 
 ## Built for your next scrim
@@ -18,7 +18,7 @@ Search by Statlocker team name, paste player profile links, or scout one side of
 
 ### 02 · Import your team's history
 
-Create a team with six Steam IDs or Statlocker profile links, then select **Find team history**. q tool searches the available player histories for matches where all six teammates were on the same side. Filter by date and match type, preview the results and import them together. Refresh later to find new games; existing match IDs are updated rather than duplicated.
+Create a team with six Steam IDs or Statlocker profile links, then select **Find team history**. By default, q tool verifies all six saved teammates on the same side. Enable trial matching to discover verified 4/6 or 5/6 games with actual fill players; customs are recommended. Filter by date and match type, preview the results and import them together. Refresh later to find new games; existing match IDs are updated rather than duplicated.
 
 ![Reports: history import, match filters, and match review](media/reports.png)
 
@@ -48,9 +48,9 @@ Save exact drafts from Statlocker, add notes alongside individual picks or bans,
 
 ## Download & install
 
-**[Download Windows installer (.exe)](https://github.com/questadl/q-tool/releases/download/v46/q-tool-Setup-v46.exe)** — Windows 10/11, 64-bit. No separate Python installation required.
+**[Download Windows installer (.exe)](https://github.com/questadl/q-tool/releases/download/v47/q-tool-Setup-v47.exe)** — Windows 10/11, 64-bit. No separate Python installation required.
 
-**[Windows and Linux release — v46](https://github.com/questadl/q-tool/releases/tag/v46)**
+**[Windows and Linux release — v47](https://github.com/questadl/q-tool/releases/tag/v47)**
 
 Use the Windows installer or Linux ZIP in the release assets, not the automatically generated GitHub Source code archive (this repository contains documentation only).
 
@@ -95,6 +95,17 @@ In **Team Analytics → More → Analytics presets**, save your current filters,
 
 [Read the complete changelog](CHANGELOG.md) · [Coaching workflow FAQ](HELP_FAQ.md#coaching-workflows--recovery)
 
+## New in v47
+
+- **Trials and partial rosters:** opt in to verified 4/6 and 5/6 games. Reports labels roster coverage; the shared Full roster only / Partial matches selector controls inclusion in Team Analytics and linked Draft Analytics. Actual fill players are included automatically and can be sorted; page arrows expose additional players. A teammate on the opposing side disqualifies the game. Full rosters remain the default; use customs for trials.
+- **Scrim Blocks:** a dedicated Reports tab with searchable and sortable saved sessions, match selection, opponent, date and coaching notes. Review a block in Team Analytics. A sortable match table shows ID, date, roster, result, draft and status; select multiple rows and Ctrl+C or Copy match IDs in either Reports tab.
+- **Scout:** add individual profiles incrementally or load an entire team, match side or multiple profiles together. Duplicate IDs refresh existing cards; failed requests retain previous results. Reset Scout in the report header starts a fresh board.
+- **Current-season scouting:** ranked and recorded customs use the same automatically resolved game-client season interval; no manual date range or all-time fallback.
+- **Linked drafts:** open a saved draft directly from the Reports Draft column or a scrim block. Link exact match IDs using the completed Statlocker draft JSON and Link game.
+- **Player names:** saved-team profile names are looked up independently and cached; use Refresh player names in Draft Tool to retry.
+
+[Full changelog](CHANGELOG.md) · [Trial roster FAQ](HELP_FAQ.md#trials--incremental-scout)
+
 ## Help, feedback & support
 **[Join the Discord](https://discord.gg/fFuA8xVBAQ)** — Get help, suggest features and follow development.
 **[Send private feedback](https://tally.so/r/Z96K5v)** — report a bug, suggest a feature or share usability feedback without posting publicly.
@@ -112,4 +123,4 @@ Copyright © 2026 Questa. All rights reserved. **Proprietary software — not op
 
 Team data is stored locally. This is an independent, unofficial project, not endorsed by Valve, Statlocker or Deadlock API. Third-party data and assets remain subject to their respective terms and rights. Read [privacy](PRIVACY.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
-v46 is a preview release. Live data depends on upstream services. The Windows installer is unsigned. q tool checks GitHub for new releases and supports confirmed, verified updates for compatible assets. Linux packages include readable Python application code.
+v47 is a preview release. Live data depends on upstream services. The Windows installer is unsigned. q tool checks GitHub for new releases and supports confirmed, verified updates for compatible assets. Linux packages include readable Python application code.

@@ -1,4 +1,4 @@
-# q tool v46 — Quick start
+# q tool v47 — Quick start
 
 ## 1. Create a team
 Open **Create team** at the top left and select **Add new team**. Enter the team name and the six active players’ Statlocker profile URLs or Steam account IDs, one per line. Click **Save & find history**.
@@ -6,7 +6,7 @@ Open **Create team** at the top left and select **Add new team**. Enter the team
 ![Create team — example roster](assets/help/create-team.png)
 
 ## 2. Import the team's history
-In **Reports → Find team history**, choose **All matches** or **Customs only**. Blank dates mean all available history. Click **Scan & preview**, then confirm. The app looks for games where the six saved players appeared on the same side and verifies their rosters. Historical availability depends on the data provider.
+In **Reports → Find team history**, choose **All matches** or **Customs only**. Blank dates mean all available history. Click **Scan & preview**, then confirm. By default, all six saved players must be on the same side. Choose Partial matches (4/6 minimum) to discover verified four- or five-player overlaps with actual fills; customs are recommended. Saved teammates on opposing sides are excluded. Historical availability depends on the data provider.
 
 ![Find team history](assets/help/find-history.png)
 
@@ -25,7 +25,7 @@ In **Reports**, double-click a game to open **Team Analytics → Match detail**.
 Use the top-left dropdown → **Add new team** to add another roster, or select a saved team. Reports, Team Analytics, Draft History, draft statistics and hero pools follow the selected team. A match is stored once even when both teams are coached in this app; canonical match notes and scouting player notes are shared. Older unmatched drafts are retained in the original default profile where possible. Review the names on older drafts before using draft analytics.
 
 ## 5. Scout opponents
-Search a full Statlocker team name, paste player profile links/IDs, or use **Scout match link** to choose a match side. Scout is independent of the active team. **Share PNG** exports the board. Scout win rates use ranked and private-lobby data, while displayed ranks are Valve rank from the last reported ranked match, not Statlocker PP.
+Search a full Statlocker team name, paste player profile links/IDs, or use **Scout match link** to choose a match side. Scout is independent of the active team. Fetches add or refresh profiles on the same board. Team searches, match sides and multiple IDs appear together after loading. Use Reset Scout in the report header before starting an unrelated opponent. **Share PNG** exports the board. Scout win rates use ranked and private-lobby data within the automatically resolved current ranked season (Deadlock API season intervals), while displayed ranks are Valve rank from the last reported ranked match, not Statlocker PP.
 
 ![Scout](assets/help/scout.png)
 
@@ -40,7 +40,7 @@ For exact drafts:
 2. Click Export JSON there and save the downloaded file. Do this as soon as the draft ends. The match history or match summary page does not have this export.
 3. In q tool, select your team, then open Draft → History. Click New, then Import JSON and select the downloaded file.
 4. Under Details, enter the actual draft date (YYYY-MM-DD), opponent and both team names. Make sure the names match the sides shown in the draft; use your saved team name for your own side.
-5. Click Save draft. After the match, import its match link in Reports → Save + fetch. Reopen the saved draft, enter the Match ID / URL under Details, and click Save draft again.
+5. Click Save draft. After the match, import its match link in Reports → Save + fetch. Reopen the saved draft and select Link game or enter its exact Match ID / URL under Details, then click Save draft again. Explicit match metadata in JSON can prefill the link. Click View draft in Reports or double-click a match within Scrim blocks to reopen it. A draft-room code alone is not a match ID.
 
 Search or expand date folders; type annotations beside picks or bans. PNG exports include the date and annotations.
 
@@ -59,9 +59,9 @@ In **Draft Tool**, use **Edit** to set each player's hero pool. **Select / drag*
 Press **F1** or click **? Help** in the sidebar. Search questions (try “missing matches”, “pick rate” or “bans”) and open full-size screenshots. The Help Center explains what each feature is useful for, shows examples, and includes troubleshooting. See HELP_FAQ.md for the same answers outside the app. Ctrl+A selects editable text; Ctrl+mouse wheel zooms, Ctrl+0 resets. Drag the sidebar/history dividers to resize.
 
 ## Installation and data
-Linux: install `python python-requests python-beautifulsoup4 python-pillow tk unzip` with your package manager. Close the app, extract `questa-tool-Linux-Update-v46.zip` over the existing `Deadlock-Draft-Scout` folder, and run `./launch.sh`. If needed, `./setup-browser.sh` installs Chromium for the fallback browser search.
+Linux: install `python python-requests python-beautifulsoup4 python-pillow tk unzip` with your package manager. Close the app, extract `questa-tool-Linux-Update-v47.zip` over the existing `Deadlock-Draft-Scout` folder, and run `./launch.sh`. If needed, `./setup-browser.sh` installs Chromium for the fallback browser search.
 
-Windows: download `q-tool-Setup-v46.exe` from the release and run it after closing q tool. Python and Chromium are bundled. The Windows installer is unsigned.
+Windows: download `q-tool-Setup-v47.exe` from the release and run it after closing q tool. Python and Chromium are bundled. The Windows installer is unsigned.
 
 Saved data is outside the app folder: Linux `~/.local/share/deadlock-draft-scout/scout.sqlite3`; Windows `%LOCALAPPDATA%\questa-tool\scout.sqlite3`. Close the app before backing up the database. Updates preserve it. v36 adds a team-to-match association table and migrates existing global player pools into team-specific settings; a copy of the previous pool map is kept in settings.
 
@@ -81,3 +81,9 @@ Branding update: on Linux run ./install-desktop.sh to refresh the installed icon
 ## v46 documentation update
 
 The expanded changelog opens on first launch unless muted. Reopen it any time with Help → What’s new. For the new coaching workflows, see the expanded Help Center topic Coaching workflows & recovery.
+
+## v47 trials and session management
+
+Use the shared **Full roster only / Partial matches** selector in Reports, Team Analytics or Draft Analytics. Partial matches includes verified 4/6 or 5/6 games and actual fill players automatically. Hover over the gold ? for an explanation. Use the Role column or sort menu for comparisons; use the page arrows to view additional players. Reports → Create scrim block opens the dedicated Scrim blocks tab. Add name, opponent, date, notes and matches; search/sort blocks or matches, then save and review. Draft Tool → Refresh player names retries name lookup independently of Scout.
+
+**Copy match IDs:** in either Reports tab, Ctrl-click or Shift-click multiple rows, then Ctrl+C or Copy match IDs. One ID per line. Scrim Blocks retains selections across searches.

@@ -1,3 +1,25 @@
+# v47 — Trials & Coaching Workflow Update
+
+## Trial rosters and fills
+- Find history now optionally includes verified 4/6 and 5/6 games on the same side; both sides must have six unique players. A saved teammate on the opposite side disqualifies the game. Full-roster matching remains the default; enabling trials defaults the search to customs, with all match types available by explicit selection.
+- Reports previews and filters identify full/partial rosters. A team-specific Full roster only / Partial matches selector controls inclusion across Reports, Team Analytics and linked Draft Analytics. Disabling partials retains saved records; explicitly imported matches can still be inspected.
+- Partial matches automatically includes actual fill players in Team Analytics. Sort by roster role, name, games or win rate; exports and analytics presets respect the active scope.
+
+## Coaching workflow
+- Simplified roster selection with a themed help bubble; refresh only the visible analytics view, and paginate player cards and comparisons so large trial histories do not create all widgets at once.
+- Scrim Blocks now has a spaced, sortable match table. Shift/Ctrl-select and Ctrl+C or Copy match IDs in both Reports tabs copies IDs one per line.
+- Reports now includes a dedicated Scrim blocks tab, with session name, opponent, date, notes, searchable/sortable games and saved blocks. Selections survive search changes. Previous blocks remain available.
+- Scout adds or refreshes individual profiles by account ID. Team searches, match sides and multi-profile imports fetch in batches and display the results together, including substitutes. Failed requests retain existing cards. Reset Scout in the report header clears the board and search fields (not saved notes).
+- Saved player names are resolved independently in the background and cached. Draft Tool has a Refresh player names action; a numeric ID remains only where a name is unavailable.
+
+- **Season-scoped scouting:** ranked and recorded custom games use the same automatically resolved current ranked-season window, sourced from Deadlock API game-client season intervals. No date override or all-time fallback. Older cards are refreshed on season rollover; failed refreshes remain labeled with their original scope.
+- **Linked drafts:** save a completed Statlocker draft JSON with its exact match ID (or select Link game). Reports has a clickable, sortable Draft column, and linked drafts are available from every scrim block containing that match. Draft team orientation is checked against recorded lineups; draft-room codes are not treated as match IDs.
+
+## Release and compatibility
+- Updated Help, README, quick start and first-launch changelog. Existing backups, draft recovery, assignments, presets, themes, and confirmed updates remain in place.
+- Live match coverage and names still depend on Statlocker. Trial matches are not automatically proof of scrims; use customs and date filters. Unlinked draft records remain separate from verified match results.
+- Windows installer is unsigned; complete the native build and verify the installer before publishing.
+
 # v46 — Release notes & coaching guide
 
 A follow-up to the v45 coaching tools and client overhaul.

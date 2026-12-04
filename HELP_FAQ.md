@@ -18,7 +18,7 @@ Prepare for opponents, review your scrims and plan drafts without spreadsheets o
 
 1. In Reports, click Find team history.
 2. Choose Customs only for scrims, or All matches. Enter a date range or leave both dates blank for all available games.
-3. Click Scan & preview and confirm. Only games with all six players on the same side qualify.
+3. Click Scan & preview and confirm. Full-roster games require six players on one side; enable trial games for four or five.
 4. Use Refresh history after your next scrim.
 
 ### Do I need to save every draft?
@@ -37,7 +37,7 @@ Open the top-left team menu → Add new team to add a roster. Select a saved tea
 
 ### Why did a game with a substitute not appear?
 
-Automatic import requires the exact six saved players. To add a game with a sub:
+Choose Partial matches (4/6 minimum) in Find team history. Customs only is recommended. To add a specific game:
 1. Copy its Statlocker match link.
 2. Select the correct team, open Reports and paste the link into Manual match import.
 3. Click Save + fetch. Check the assigned side and roster; games without a clear team match cannot contribute reliable team stats.
@@ -53,7 +53,7 @@ See which heroes opponents play most and how they perform. Use the report to pre
 
 ### Why is a rank or win rate different from Statlocker?
 
-Scout win rates use ranked and private-lobby matches. The displayed rank is the last reported Valve rank, not Statlocker PP. The data source may have incomplete or older records. Check the number of games before comparing hero win rates.
+Scout win rates use ranked and private-lobby matches within the same automatically resolved current season. The displayed rank is the last reported Valve rank, not Statlocker PP. The data source may have incomplete or older records. Check the number of games before comparing hero win rates.
 
 ## Reports
 
@@ -61,7 +61,7 @@ Scout win rates use ranked and private-lobby matches. The displayed rank is the 
 
 1. Check the top-left team and use the pencil to verify all six player IDs.
 2. Open Find team history, clear both dates and select All matches.
-3. Click Scan & preview. If a player was substituted, use Manual match import instead. Only matches recorded by the data provider can be found.
+3. Click Scan & preview. If a player was substituted, enable Include trial games or use Manual match import. Only matches recorded by the data provider can be found.
 
 ### How do I add or refresh games?
 
@@ -189,19 +189,23 @@ Ctrl+A selects editable text. Ctrl+mouse wheel changes zoom; Ctrl+0 resets it. D
 
 ### Will an update erase my team?
 
-The database is stored outside the application folder. Close q tool and back up scout.sqlite3 before updating. Linux: ~/.local/share/deadlock-draft-scout/. Windows: %LOCALAPPDATA%\questa-tool\. Use the verified in-app update when available, or install manually with the appropriate platform package. Use Help → What’s new for patch notes; Don’t remind me turns automatic announcements off.
+The database is stored outside the application folder. Close q tool and back up scout.sqlite3 before updating. Linux: ~/.local/share/deadlock-draft-scout/. Windows: %LOCALAPPDATA%\questa-tool\. Use the verified in-app update when available, or install manually. Use Help → What’s new for patch notes; Don’t remind me turns automatic announcements off.
 
 ## Updates & feedback
 
-**How do I update?** Click Check for updates in the sidebar. Download and verify the platform update, then confirm installation. If no compatible verified asset is available, open the release page and install manually after backing up your data.
+### How do I get updates?
 
-**How do I send private feedback?** Click Send feedback or visit https://tally.so/r/Z96K5v. Include your version and OS; Discord and screenshots are optional. Do not include private scrim data.
+q tool checks GitHub when you open it. Click Check for updates in the sidebar at any time. If an exact platform asset and its SHA-256 digest are available, download and verify it, then confirm installation. Windows opens the standard installer; Linux retains the old application folder. Otherwise open the release page and update manually.
+
+### How do I send feedback privately?
+
+Click Send feedback in the sidebar. The Tally form opens in your browser. Choose the issue, describe it and include your app version and operating system. A screenshot or Discord username is optional. Do not include private scrim data or passwords.
 
 ## Coaching workflows & recovery
 
 ### How do I create a scrim block?
 
-Open Reports → Scrim blocks. Click New, enter a block name and optionally the opponent and date. Select games inside the dialog with Ctrl (individual games) or Shift (range). Add coaching notes and click Save block. Select the saved block and click Review in Analytics. Clear filters to return to all games. Deleting a block removes the grouping, not the underlying matches.
+Open Reports → Scrim blocks. Click New block, enter a block name and optionally the opponent and date. Select games inside the Scrim blocks tab with Ctrl (individual games) or Shift (range). Add coaching notes and click Save block. Select the saved block and click Review in Analytics. Clear filters to return to all games. Deleting a block removes the grouping, not the underlying matches.
 
 ### How do I prepare an opponent report?
 
@@ -229,12 +233,44 @@ In Help → Recovery & diagnostics, click Copy diagnostic summary and review it 
 
 ### Where are patch notes and updates?
 
-The full changelog opens once on the first launch of v46 unless automatic announcements were disabled. Help → What’s new always reopens it. Got it dismisses this version; Don’t remind me disables future automatic announcements. Check for updates in the sidebar to find compatible verified downloads. Installation requires confirmation.
+The full changelog opens once on the first launch of v47 unless automatic announcements were disabled. Help → What’s new always reopens it. Got it dismisses this version; Don’t remind me disables future automatic announcements. Check for updates in the sidebar to find compatible verified downloads. Installation requires confirmation.
 
 ### How do I join the community?
 
 Join the q tool Discord at https://discord.gg/fFuA8xVBAQ for help and feature discussion. Use Send feedback for a private Tally submission. Avoid posting private scrim information publicly.
 
-### How do I roll back an application update?
+## Trials & incremental Scout
 
-Linux: close q tool, rename the current `Deadlock-Draft-Scout` directory, then rename the retained `.q-tool-rollback-*` directory back to `Deadlock-Draft-Scout`. Windows: reinstall an earlier trusted installer if needed. Neither action automatically rolls back the shared database; restore a backup only when necessary.
+### How do trial games work?
+
+In Reports → Find team history, choose Partial matches (4/6 minimum). The scan checks all six player histories, verifies both six-player sides, and rejects any saved teammate on the opposite side. Choose Customs only to avoid ranked or unranked pubs. The preview separates full and partial matches. The Full roster only / Partial matches selector is shared across Reports, Team Analytics and Draft Analytics; choosing Full roster only hides partial matches without deleting them. Explicit manual imports can still be saved for inspection.
+
+### Can I compare trial players?
+
+In Team Analytics choose Partial matches to include actual fills automatically. Fills are the actual other players on your verified side, not permanent roster members. Sort player averages by name, games, win rate or core then fills; Player × match has sortable Role and Player columns. Additional players are accessible via page arrows in Player averages and All stats. Exports follow the roster scope.
+
+### How do I add individual Scout profiles?
+
+Paste one or more profile links or IDs and click Add / refresh players. Individual profiles add or refresh by Steam ID; a team search, match-side import or multi-profile fetch displays the returned roster together. Existing results survive failed fetches. Reset Scout in the report header clears the board and both search fields, not saved player notes. Reset before scouting an unrelated opponent.
+
+### Why do IDs show instead of names?
+
+q tool looks up saved team profiles in the background and caches known Steam names. Draft Tool → Refresh player names retries the lookup. An ID remains if upstream has no name or the request fails.
+
+### How do I create and sort a scrim block?
+
+Reports → Create scrim block opens the Scrim blocks tab and preselects the current match if selected. Enter a name, opponent, date and notes. Search and sort saved blocks or the column-based match table; selections survive match filtering. Ctrl/Shift-click to select multiple games, then use Ctrl+C or Copy match IDs (one per line). Match History supports the same copy action. Save block, then Review in Analytics. Existing v45/v46 blocks remain available; partial matches in a block follow the shared filter.
+
+## Season scope & linked drafts
+
+### Which games count in Scout?
+
+Scout uses the current ranked-season interval from Deadlock API game-client season metadata, with both ranked and recorded private-lobby games restricted to that same interval. There is no manual date override. If the current season cannot be verified, the fetch stops rather than using all-time statistics. Previous cards keep their original scope if a refresh fails. The rank label is the last reported Valve rank, not Statlocker PP.
+
+### How do I link a draft to Reports and Scrim blocks?
+
+Import the completed Statlocker draft JSON in Draft → History. If it includes an explicit match ID, q tool uses it; otherwise choose Link game and select the played match, or enter its match ID / URL. Save draft. Reports shows View draft in the Draft column; click it to open the saved draft. Link draft opens the linking workflow if no draft exists. In Scrim blocks, select a saved block and double-click a match or use Open / link draft. All blocks containing that match show its linked draft automatically. Draft-room codes are not match IDs; exact bans and order require the original JSON.
+
+### How do I copy several match IDs?
+
+In Reports → Match history or Scrim blocks, Ctrl-click individual rows or Shift-click a range. Press Ctrl+C while the match table has focus, or click **Copy match IDs**. IDs are copied one per line. In Scrim blocks, selected rows retained outside the current search are also copied; the selection summary shows how many are hidden.
