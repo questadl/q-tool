@@ -3,7 +3,7 @@
   <h1>q tool</h1>
   <p><b>Deadlock scouting, drafting and team analytics.</b></p>
   <p>Built for competitive coaches and teams.</p>
-  <p><a href="https://github.com/questadl/q-tool/releases/tag/v47">Download v47</a> · <a href="GETTING_STARTED.md">Quick start</a> · <a href="HELP_FAQ.md">Help & FAQ</a> · <a href="https://discord.gg/fFuA8xVBAQ">Join Discord</a> · <a href="https://ko-fi.com/questadl">Support on Ko-fi</a></p>
+  <p><a href="https://github.com/questadl/q-tool/releases/tag/v48">Download v48</a> · <a href="GETTING_STARTED.md">Quick start</a> · <a href="HELP_FAQ.md">Help & FAQ</a> · <a href="https://discord.gg/fFuA8xVBAQ">Join Discord</a> · <a href="https://ko-fi.com/questadl">Support on Ko-fi</a></p>
 </div>
 
 ## Built for your next scrim
@@ -48,9 +48,9 @@ Save exact drafts from Statlocker, add notes alongside individual picks or bans,
 
 ## Download & install
 
-**[Download Windows installer (.exe)](https://github.com/questadl/q-tool/releases/download/v47/q-tool-Setup-v47.exe)** — Windows 10/11, 64-bit. No separate Python installation required.
+**[Download Windows installer (.exe)](https://github.com/questadl/q-tool/releases/download/v48/q-tool-Setup-v48.exe)** — Windows 10/11, 64-bit. No separate Python installation required.
 
-**[Windows and Linux release — v47](https://github.com/questadl/q-tool/releases/tag/v47)**
+**[Windows and Linux release — v48](https://github.com/questadl/q-tool/releases/tag/v48)**
 
 Use the Windows installer or Linux ZIP in the release assets, not the automatically generated GitHub Source code archive (this repository contains documentation only).
 
@@ -106,6 +106,11 @@ In **Team Analytics → More → Analytics presets**, save your current filters,
 
 [Full changelog](CHANGELOG.md) · [Trial roster FAQ](HELP_FAQ.md#trials--incremental-scout)
 
+## New in v48
+
+- **Reliable match retrieval:** full match statistics load directly from Deadlock API, even if a Statlocker summary page cannot be parsed. Trial roster checks and exact draft links remain intact. Retry failed games in Reports → More → Retry unloaded games.
+- **Shareable error logs:** save a private text report directly from an import error dialog. Match IDs are optional and no raw match data or credentials are exported. Open private feedback to share the report with support.
+
 ## Help, feedback & support
 **[Join the Discord](https://discord.gg/fFuA8xVBAQ)** — Get help, suggest features and follow development.
 **[Send private feedback](https://tally.so/r/Z96K5v)** — report a bug, suggest a feature or share usability feedback without posting publicly.
@@ -123,4 +128,4 @@ Copyright © 2026 Questa. All rights reserved. **Proprietary software — not op
 
 Team data is stored locally. This is an independent, unofficial project, not endorsed by Valve, Statlocker or Deadlock API. Third-party data and assets remain subject to their respective terms and rights. Read [privacy](PRIVACY.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
-v47 is a preview release. Live data depends on upstream services. The Windows installer is unsigned. q tool checks GitHub for new releases and supports confirmed, verified updates for compatible assets. Linux packages include readable Python application code.
+v48 is a preview release. Live data depends on upstream services. The Windows installer is unsigned. q tool checks GitHub for new releases and supports confirmed, verified updates for compatible assets. Linux packages include readable Python application code.

@@ -233,7 +233,7 @@ In Help → Recovery & diagnostics, click Copy diagnostic summary and review it 
 
 ### Where are patch notes and updates?
 
-The full changelog opens once on the first launch of v47 unless automatic announcements were disabled. Help → What’s new always reopens it. Got it dismisses this version; Don’t remind me disables future automatic announcements. Check for updates in the sidebar to find compatible verified downloads. Installation requires confirmation.
+The full changelog opens once on the first launch of each new version unless automatic announcements were disabled. Help → What’s new always reopens it. Got it dismisses this version; Don’t remind me disables future automatic announcements. Check for updates in the sidebar to find compatible verified downloads. Installation requires confirmation.
 
 ### How do I join the community?
 
@@ -274,3 +274,9 @@ Import the completed Statlocker draft JSON in Draft → History. If it includes 
 ### How do I copy several match IDs?
 
 In Reports → Match history or Scrim blocks, Ctrl-click individual rows or Shift-click a range. Press Ctrl+C while the match table has focus, or click **Copy match IDs**. IDs are copied one per line. In Scrim blocks, selected rows retained outside the current search are also copied; the selection summary shows how many are hidden.
+
+## Match retrieval and error reports
+
+**My matches are discovered but not loaded.** In Reports choose the relevant roster scope, then More → Retry unloaded games. v48 reads full metadata directly instead of requiring the Statlocker webpage. If the API does not have full valid metadata, the match stays pending and existing saved data is not replaced.
+
+**How do I send an error log?** When a match import fails, click Save error log, choose a location, and review the text file. Match IDs are omitted unless you explicitly enable them; include them only if you are comfortable sharing the match identifiers. Use Private feedback to open the feedback form and paste the relevant text or share the file privately with support. Help → Recovery & diagnostics can also save the diagnostic summary, and reopen the last import error report during the current session. Nothing is automatically uploaded.

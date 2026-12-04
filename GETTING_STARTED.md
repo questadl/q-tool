@@ -1,4 +1,4 @@
-# q tool v47 — Quick start
+# q tool v48 — Quick start
 
 ## 1. Create a team
 Open **Create team** at the top left and select **Add new team**. Enter the team name and the six active players’ Statlocker profile URLs or Steam account IDs, one per line. Click **Save & find history**.
@@ -59,9 +59,9 @@ In **Draft Tool**, use **Edit** to set each player's hero pool. **Select / drag*
 Press **F1** or click **? Help** in the sidebar. Search questions (try “missing matches”, “pick rate” or “bans”) and open full-size screenshots. The Help Center explains what each feature is useful for, shows examples, and includes troubleshooting. See HELP_FAQ.md for the same answers outside the app. Ctrl+A selects editable text; Ctrl+mouse wheel zooms, Ctrl+0 resets. Drag the sidebar/history dividers to resize.
 
 ## Installation and data
-Linux: install `python python-requests python-beautifulsoup4 python-pillow tk unzip` with your package manager. Close the app, extract `questa-tool-Linux-Update-v47.zip` over the existing `Deadlock-Draft-Scout` folder, and run `./launch.sh`. If needed, `./setup-browser.sh` installs Chromium for the fallback browser search.
+Linux: install `python python-requests python-beautifulsoup4 python-pillow tk unzip` with your package manager. Close the app, extract `questa-tool-Linux-Update-v48.zip` over the existing `Deadlock-Draft-Scout` folder, and run `./launch.sh`. If needed, `./setup-browser.sh` installs Chromium for the fallback browser search.
 
-Windows: download `q-tool-Setup-v47.exe` from the release and run it after closing q tool. Python and Chromium are bundled. The Windows installer is unsigned.
+Windows: download `q-tool-Setup-v48.exe` from the release and run it after closing q tool. Python and Chromium are bundled. The Windows installer is unsigned.
 
 Saved data is outside the app folder: Linux `~/.local/share/deadlock-draft-scout/scout.sqlite3`; Windows `%LOCALAPPDATA%\questa-tool\scout.sqlite3`. Close the app before backing up the database. Updates preserve it. v36 adds a team-to-match association table and migrates existing global player pools into team-specific settings; a copy of the previous pool map is kept in settings.
 
@@ -87,3 +87,9 @@ The expanded changelog opens on first launch unless muted. Reopen it any time wi
 Use the shared **Full roster only / Partial matches** selector in Reports, Team Analytics or Draft Analytics. Partial matches includes verified 4/6 or 5/6 games and actual fill players automatically. Hover over the gold ? for an explanation. Use the Role column or sort menu for comparisons; use the page arrows to view additional players. Reports → Create scrim block opens the dedicated Scrim blocks tab. Add name, opponent, date, notes and matches; search/sort blocks or matches, then save and review. Draft Tool → Refresh player names retries name lookup independently of Scout.
 
 **Copy match IDs:** in either Reports tab, Ctrl-click or Shift-click multiple rows, then Ctrl+C or Copy match IDs. One ID per line. Scrim Blocks retains selections across searches.
+
+## Match retrieval and error reports
+
+**My matches are discovered but not loaded.** In Reports choose the relevant roster scope, then More → Retry unloaded games. v48 reads full metadata directly instead of requiring the Statlocker webpage. If the API does not have full valid metadata, the match stays pending and existing saved data is not replaced.
+
+**How do I send an error log?** When a match import fails, click Save error log, choose a location, and review the text file. Match IDs are omitted unless you explicitly enable them; include them only if you are comfortable sharing the match identifiers. Use Private feedback to open the feedback form and paste the relevant text or share the file privately with support. Help → Recovery & diagnostics can also save the diagnostic summary, and reopen the last import error report during the current session. Nothing is automatically uploaded.

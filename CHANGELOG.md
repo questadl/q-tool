@@ -1,3 +1,21 @@
+# v48 — Match Import Recovery & Error Logs
+
+## Fixed
+- Full match retrieval now reads Deadlock API metadata directly. A changed, missing or JavaScript-rendered Statlocker summary no longer blocks otherwise valid match data. Statlocker links remain available for review.
+- Numeric team mapping follows the documented metadata convention (Team 0 = Hidden King, Team 1 = Archmother). Validate match ID, 12 unique accounts, two complete sides and a valid winner. Trial overlap validation remains unchanged, including retries of discovered games.
+- Verified match dates are recorded during discovery when available. Both Unix timestamps and ISO dates are accepted. Existing notes, drafts and saved matches are preserved.
+- Reports and Scrim Blocks distinguish failed imports with Retry needed. Use Reports → More → Retry unloaded games; partial scope must be enabled for trial games.
+
+## New: private support logs
+- A failed history scan or full-match batch opens a themed dialog with Save error log and Private feedback. The text file includes app version, OS, time, failure stage, error class and HTTP status when present. Match IDs are optional and off by default; no account IDs, names, notes, raw metadata, paths or credentials are included. No automatic submission.
+- Help → Recovery & diagnostics also offers Save diagnostic log and the last import error report from the current session.
+- All v47 coaching workflows and updater functionality remain available.
+
+## Update
+Windows: use the standalone installer. Linux: extract the platform ZIP over the existing application after closing it, or use the confirmed in-app updater. Back up your database before manual replacement. Unsigned installer; live upstream availability varies.
+
+---
+
 # v47 — Trials & Coaching Workflow Update
 
 ## Trial rosters and fills
