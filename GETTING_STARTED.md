@@ -1,4 +1,4 @@
-# q tool v45 — Quick start
+# q tool v46 — Quick start
 
 ## 1. Create a team
 Open **Create team** at the top left and select **Add new team**. Enter the team name and the six active players’ Statlocker profile URLs or Steam account IDs, one per line. Click **Save & find history**.
@@ -59,15 +59,15 @@ In **Draft Tool**, use **Edit** to set each player's hero pool. **Select / drag*
 Press **F1** or click **? Help** in the sidebar. Search questions (try “missing matches”, “pick rate” or “bans”) and open full-size screenshots. The Help Center explains what each feature is useful for, shows examples, and includes troubleshooting. See HELP_FAQ.md for the same answers outside the app. Ctrl+A selects editable text; Ctrl+mouse wheel zooms, Ctrl+0 resets. Drag the sidebar/history dividers to resize.
 
 ## Installation and data
-Linux: install `python python-requests python-beautifulsoup4 python-pillow tk unzip` with your package manager. Close the app, extract `questa-tool-Linux-Update-v45.zip` over the existing `Deadlock-Draft-Scout` folder, and run `./launch.sh`. If needed, `./setup-browser.sh` installs Chromium for the fallback browser search.
+Linux: install `python python-requests python-beautifulsoup4 python-pillow tk unzip` with your package manager. Close the app, extract `questa-tool-Linux-Update-v46.zip` over the existing `Deadlock-Draft-Scout` folder, and run `./launch.sh`. If needed, `./setup-browser.sh` installs Chromium for the fallback browser search.
 
-Windows: download `q-tool-Setup-v45.exe` from the release and run it after closing q tool. Python and Chromium are bundled. The Windows installer is unsigned.
+Windows: download `q-tool-Setup-v46.exe` from the release and run it after closing q tool. Python and Chromium are bundled. The Windows installer is unsigned.
 
 Saved data is outside the app folder: Linux `~/.local/share/deadlock-draft-scout/scout.sqlite3`; Windows `%LOCALAPPDATA%\questa-tool\scout.sqlite3`. Close the app before backing up the database. Updates preserve it. v36 adds a team-to-match association table and migrates existing global player pools into team-specific settings; a copy of the previous pool map is kept in settings.
 
-Patch announcements: choose Not now for this version, or Don't remind me for all future automatic announcements. Help → What’s new remains available. Multi-match imports show a focused progress screen until completion; do not close the app while importing unless necessary.
+Patch announcements: choose Got it for this version, or Don't remind me for all future automatic announcements. Help → What’s new remains available. Multi-match imports show a focused progress screen until completion; do not close the app while importing unless necessary.
 
-Branding update: on Linux run ./install-desktop.sh to refresh the installed icon. On Windows rerun Install-Windows.bat to refresh shortcuts. If a pinned taskbar icon is cached, unpin and pin the refreshed shortcut. The database location is unchanged.
+Branding update: on Linux run ./install-desktop.sh to refresh the installed icon. On Windows rerun the current installer to refresh shortcuts. If a pinned taskbar icon is cached, unpin and pin the refreshed shortcut. The database location is unchanged.
 
 ## What's new in v45
 
@@ -77,3 +77,7 @@ Branding update: on Linux run ./install-desktop.sh to refresh the installed icon
 - **Draft Tool:** each completed action saves automatically; Undo / Redo or Ctrl+Z / Ctrl+Y (Ctrl+Shift+Z also redoes). Hover over a hero to see why it is available or unavailable. Keyboard shortcuts do not intercept entry and text editing.
 - **Help → Recovery & diagnostics:** create a verified local database backup or copy sanitized diagnostic events. Import cancellation stops after the current request or match; completed saves remain intact.
 - **Check for updates:** if GitHub supplies an exact platform asset and SHA-256 digest, you can download and verify it before confirming installation. Otherwise use the release page. Linux requires a writable application directory and filesystem support for atomic directory exchange; the old app remains in a sibling `.q-tool-rollback-*` folder. Windows uses the normal installer UI. No silent installation.
+
+## v46 documentation update
+
+The expanded changelog opens on first launch unless muted. Reopen it any time with Help → What’s new. For the new coaching workflows, see the expanded Help Center topic Coaching workflows & recovery.

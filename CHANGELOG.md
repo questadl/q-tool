@@ -1,14 +1,42 @@
-# v45 — Stability and quality of life
+# v46 — Release notes & coaching guide
 
-- Consistent charcoal-and-gold dialog styling, including scrim blocks, presets, report editors, date pickers and update progress.
-- Verified daily local SQLite backups, manual backups and local-only diagnostics.
-- Atomic draft autosave, recovery, Undo/Redo and keyboard shortcuts. Preserves the v44 assignment-removal fix.
-- Explain unavailable heroes; keep draft history consistent with pool changes.
-- Cancellable match/history imports, progress, bounded HTTP retries and clearer service errors.
-- Single-instance protection, saved window size and existing persistent zoom.
-- Named analytics presets, scrim blocks and opponent preparation reports, all locally scoped.
-- Opt-in verified update download and installation. Windows opens the installer; Linux retains the previous app folder using atomic exchange. Manual download remains available.
-- Updated Windows build verification and release workflow.
+A follow-up to the v45 coaching tools and client overhaul.
+
+- **In-app changelog:** a full, scrollable walkthrough appears on first launch (unless muted); reopen it from Help → What’s new.
+- **Help and FAQ:** practical instructions for scrim blocks, opponent preparation, presets, draft recovery, cancellation, backups and updates.
+- **GitHub documentation:** expanded feature descriptions and clearer v45 release notes.
+
+No change to saved team data, analytics formulas, or draft logic.
+
+# v45 — Coaching Tools & Client Overhaul
+
+A bigger update for the whole coaching workflow: prepare opponents, organize scrims, reuse analytics views and recover unfinished drafts.
+
+## New coaching workflows
+
+- **Scrim blocks:** Reports → Scrim blocks: group saved games into practice sessions, record opponent/date and session notes, then review the group in Team Analytics.
+- **Opponent preparation:** Scout → Prepare opponent: turn a scouting report into editable prep notes with observed hero priorities, player comfort picks and coverage from your own hero pools. Copy or save it as text.
+- **Analytics presets:** Team Analytics → More → Analytics presets: name and reuse filters, selected players, chart choices and scrim-block views for each team.
+
+## Drafting feels better
+
+- **Draft recovery and Undo / Redo:** Completed actions save automatically. Resume an unfinished draft, use Ctrl+Z to undo or Ctrl+Y / Ctrl+Shift+Z to redo.
+- **Clearer availability:** Hover over heroes to see why they are unavailable. Removing an assignment restores eligible alternatives without clearing unrelated picks or bans.
+
+## A more dependable client
+
+- **Backups and diagnostics:** Verified daily local database backups (up to 14) and manual backups in Help → Recovery & diagnostics. Copy a local diagnostic summary only when you choose.
+- **Safer imports:** Bounded network retries, clearer errors and cancellation. Completed matches stay saved; the current request or match may finish before cancellation.
+- **Interface polish:** Charcoal-and-gold dialogs, remembered window size and zoom, and protection against conflicting app instances.
+
+## Installation and updates
+
+- **Windows installer:** The Windows EXE bundles Python and Chromium. No separate Python setup is required.
+- **Verified in-app updates:** Check for updates in the sidebar. Compatible downloads are checked against GitHub SHA-256 metadata, then installed only after confirmation. Linux retains the previous app folder; Windows opens the installer.
+
+Existing team data remains local. Windows installer is unsigned; install v45 manually once if coming from v43/v44. Live data depends on upstream services.
+
+Discord: https://discord.gg/fFuA8xVBAQ · Private feedback: https://tally.so/r/Z96K5v
 
 # v44 — Draft assignment fix
 

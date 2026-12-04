@@ -181,7 +181,7 @@ Check your internet connection. In Draft Tool, use Reload art. Images may not be
 
 ### What if an import is taking a while?
 
-Large imports need multiple network requests. Wait for the progress screen to finish; completed matches are saved individually. If a refresh fails, the previous saved statistics are kept. Retry later rather than launching another import.
+Large imports need multiple network requests. Use Cancel if you need to stop; the current request or match may finish first. completed matches are saved individually. If a refresh fails, the previous saved statistics are kept. Retry later rather than launching another import.
 
 ### How do I make the app easier to read?
 
@@ -197,10 +197,44 @@ The database is stored outside the application folder. Close q tool and back up 
 
 **How do I send private feedback?** Click Send feedback or visit https://tally.so/r/Z96K5v. Include your version and OS; Discord and screenshots are optional. Do not include private scrim data.
 
-## v45 recovery and workflow
+## Coaching workflows & recovery
 
-See [Quick start](GETTING_STARTED.md#whats-new-in-v45) for new controls. Backups are stored in the `backups` directory beside the database (up to 14 snapshots); an existing database is backed up once per day when opening it. Use Help → Recovery & diagnostics to create a fresh one. To restore a database, close every app instance, preserve the current database and its `-wal` / `-shm` files elsewhere, then copy the selected backup to `scout.sqlite3` without leaving old WAL/SHM files beside it.
+### How do I create a scrim block?
 
-Linux application rollback: close the app and rename the current `Deadlock-Draft-Scout` folder to a different name, then rename the retained `.q-tool-rollback-*` folder back to `Deadlock-Draft-Scout`. The shared local database is not automatically rolled back. Windows: reinstall an earlier trusted installer if needed; manually restore the database backup only if required.
+Open Reports → Scrim blocks. Click New, enter a block name and optionally the opponent and date. Select games inside the dialog with Ctrl (individual games) or Shift (range). Add coaching notes and click Save block. Select the saved block and click Review in Analytics. Clear filters to return to all games. Deleting a block removes the grouping, not the underlying matches.
 
-Cancel imports from the loading card or history scan dialog. The current network request or match may need to finish first, and completed match saves are retained.
+### How do I prepare an opponent report?
+
+Scout a team or roster first. Click Prepare opponent on Scout. The editable text report combines recorded hero appearances, player comfort picks and your active team’s hero pool coverage. Click Copy report or Save report. The source is the top four recorded heroes per scouted player (ranked and private lobbies), not a full draft history or automatic ban recommendation.
+
+### How do I save my analytics layout?
+
+Set your match, hero, date and player filters and choose your charts. Open Team Analytics → More → Analytics presets, click Save current and name the preset. Select it later and click Load. Presets are saved for the active team and can include a scrim-block selection.
+
+### How do I recover a draft or undo a mistake?
+
+Completed draft actions are saved automatically. Reopen the same team and Draft Tool to resume. Use Undo action / Redo, Ctrl+Z / Ctrl+Y or Ctrl+Shift+Z outside text inputs. Hover over a hero to see its availability reason. Clicking × on an assignment releases that pick; Reset draft clears live selections but keeps hero pools.
+
+### How do I cancel an import?
+
+Click Cancel on the progress card or history scan. The current network request or match may need to finish first. Completed matches remain saved; retry unloaded games or refresh history later.
+
+### How do I back up or recover my database?
+
+Open Help → Recovery & diagnostics and click Create backup now. Existing databases receive a verified backup once per day, with up to 14 snapshots kept in the backups folder beside scout.sqlite3. For a restore, close every instance, preserve the current database and its WAL/SHM files elsewhere, then copy the selected backup to scout.sqlite3. Do not leave old WAL/SHM files beside the restored database.
+
+### How do I share diagnostics safely?
+
+In Help → Recovery & diagnostics, click Copy diagnostic summary and review it before sending via private feedback. The summary includes event codes and exception types, not team or match contents. Nothing is sent automatically. The separate Windows startup log may contain paths or tracebacks and should be redacted.
+
+### Where are patch notes and updates?
+
+The full changelog opens once on the first launch of v46 unless automatic announcements were disabled. Help → What’s new always reopens it. Got it dismisses this version; Don’t remind me disables future automatic announcements. Check for updates in the sidebar to find compatible verified downloads. Installation requires confirmation.
+
+### How do I join the community?
+
+Join the q tool Discord at https://discord.gg/fFuA8xVBAQ for help and feature discussion. Use Send feedback for a private Tally submission. Avoid posting private scrim information publicly.
+
+### How do I roll back an application update?
+
+Linux: close q tool, rename the current `Deadlock-Draft-Scout` directory, then rename the retained `.q-tool-rollback-*` directory back to `Deadlock-Draft-Scout`. Windows: reinstall an earlier trusted installer if needed. Neither action automatically rolls back the shared database; restore a backup only when necessary.

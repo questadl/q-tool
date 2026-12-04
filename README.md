@@ -3,7 +3,7 @@
   <h1>q tool</h1>
   <p><b>Deadlock scouting, drafting and team analytics.</b></p>
   <p>Built for competitive coaches and teams.</p>
-  <p><a href="https://github.com/questadl/q-tool/releases/tag/v45">Download v45</a> · <a href="GETTING_STARTED.md">Quick start</a> · <a href="HELP_FAQ.md">Help & FAQ</a> · <a href="https://ko-fi.com/questadl">Support on Ko-fi</a></p>
+  <p><a href="https://github.com/questadl/q-tool/releases/tag/v46">Download v46</a> · <a href="GETTING_STARTED.md">Quick start</a> · <a href="HELP_FAQ.md">Help & FAQ</a> · <a href="https://discord.gg/fFuA8xVBAQ">Join Discord</a> · <a href="https://ko-fi.com/questadl">Support on Ko-fi</a></p>
 </div>
 
 ## Built for your next scrim
@@ -48,9 +48,9 @@ Save exact drafts from Statlocker, add notes alongside individual picks or bans,
 
 ## Download & install
 
-**[Download Windows installer (.exe)](https://github.com/questadl/q-tool/releases/download/v45/q-tool-Setup-v45.exe)** — Windows 10/11, 64-bit. No separate Python installation required.
+**[Download Windows installer (.exe)](https://github.com/questadl/q-tool/releases/download/v46/q-tool-Setup-v46.exe)** — Windows 10/11, 64-bit. No separate Python installation required.
 
-**[Windows and Linux release — v45](https://github.com/questadl/q-tool/releases/tag/v45)**
+**[Windows and Linux release — v46](https://github.com/questadl/q-tool/releases/tag/v46)**
 
 Use the Windows installer or Linux ZIP in the release assets, not the automatically generated GitHub Source code archive (this repository contains documentation only).
 
@@ -59,7 +59,7 @@ Use the Windows installer or Linux ZIP in the release assets, not the automatica
 | Windows 10/11 | Run the Windows installer above, then launch q tool from Start or the desktop. |
 | Linux (Arch / EndeavourOS) | Install Python, Tk, Requests, Beautiful Soup, Pillow and unzip. Extract the Linux ZIP and run `./launch.sh` from `Deadlock-Draft-Scout`. |
 
-Existing users: close the app, back up the local database and extract over the existing application folder. To refresh Linux desktop/taskbar icons, run `./install-desktop.sh`. On Windows, rerun the installer to refresh shortcuts; pinned icons may need to be unpinned and pinned again. See [Quick start](GETTING_STARTED.md) for details.
+Existing v45+ users: use Check for updates to download and confirm a verified update when available. For manual updates, close the app, back up the database and run the Windows installer or extract the Linux ZIP over the existing application folder. To refresh Linux desktop/taskbar icons, run `./install-desktop.sh`. On Windows, rerun the installer to refresh shortcuts; pinned icons may need to be unpinned and pinned again. See [Quick start](GETTING_STARTED.md) for details.
 
 ### Start here
 
@@ -69,9 +69,31 @@ Existing users: close the app, back up the local database and extract over the e
 
 **Want exact draft details?** Click **Export JSON** on the completed Statlocker draft page, then import the file in Draft → History. Link it to the played match after importing the match into Reports. Match-history imports alone contain final compositions and results, not the original ban and pick sequence. Missing draft information does not count as zero in ban or order statistics.
 
-## v45 — Stability & Quality of Life
+## Coaching tools added in v45
 
-Local backups and draft recovery, import cancellation, Undo/Redo, analytics presets, scrim blocks, opponent preparation and verified update installation. See the [changelog](CHANGELOG.md) for details.
+### 06 · Review a whole scrim, not just one game
+
+Open **Reports → Scrim blocks** to group saved matches by practice session. Add an opponent, date and coaching notes, then choose **Review in Analytics** to focus your charts and player statistics on that block. Clear filters to return to your full history. Deleting a block does not delete matches.
+
+### 07 · Build an opponent game plan
+
+After scouting a team, click **Prepare opponent**. The editable report summarizes recorded hero appearances and player comfort picks, then compares them with your active team's hero pools. Add your own coaching notes, copy the report or save it as text. This uses the current Scout sample, not a full pick/ban history or an automated ban recommendation.
+
+### 08 · Reuse your review setup
+
+In **Team Analytics → More → Analytics presets**, save your current filters, selected players and chart configuration as a named preset. Keep a view for each recurring review task, including scrim-block analysis. Presets are team-specific.
+
+### 09 · Draft and review with confidence
+
+- Draft actions save automatically; resume an unfinished draft, undo or redo changes, and hover over heroes for availability explanations.
+- Cancel lengthy imports without losing completed match saves. Network requests use bounded retries and clearer errors.
+- Use **Help → Recovery & diagnostics** for daily verified local backups, manual backups and an optional diagnostic summary.
+- Window size and zoom are remembered, and subwindows share the charcoal-and-gold theme.
+- **Check for updates** offers compatible, SHA-256-verified downloads and installation after confirmation. The Windows installer bundles Python and Chromium.
+
+**New in v46:** an expanded first-launch changelog, searchable coaching workflow Help and clearer documentation. Reopen the changelog any time through **Help → What’s new**.
+
+[Read the complete changelog](CHANGELOG.md) · [Coaching workflow FAQ](HELP_FAQ.md#coaching-workflows--recovery)
 
 ## Help, feedback & support
 **[Join the Discord](https://discord.gg/fFuA8xVBAQ)** — Get help, suggest features and follow development.
@@ -90,4 +112,4 @@ Copyright © 2026 Questa. All rights reserved. **Proprietary software — not op
 
 Team data is stored locally. This is an independent, unofficial project, not endorsed by Valve, Statlocker or Deadlock API. Third-party data and assets remain subject to their respective terms and rights. Read [privacy](PRIVACY.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
-v45 is a preview release. Live data depends on upstream services. The Windows installer is unsigned. q tool checks GitHub for new releases and supports confirmed, verified updates for compatible assets. Linux packages include readable Python application code.
+v46 is a preview release. Live data depends on upstream services. The Windows installer is unsigned. q tool checks GitHub for new releases and supports confirmed, verified updates for compatible assets. Linux packages include readable Python application code.
